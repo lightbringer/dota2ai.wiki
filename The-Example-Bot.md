@@ -10,7 +10,7 @@ Here is how you run things:
 - Unzip to a directory of your likings. I will refer to that directory simply as `Tomcat`
 - Edit `Tomcat/conf/tomcat-users.xml`. Before the `</tomcat-users>` line, add `  <user username="tomcat" password="tomcat" roles="tomcat,manager-gui"/>` Save that file
 - Open a terminal, navigate to `Tomcat/bin`. Start the server using `catalina start`
-- Download the latest version of my Java framework (it's currently [this file](https://github.com/lightbringer/dota2ai/blob/mvn-repo/se/lu/lucs/Dota2BotFramework/0.0.1-SNAPSHOT/Dota2BotFramework-0.0.1-20160705.175157-1.war)). It's ending on *.war
+- Download the latest version of my Java framework (it's currently [this file](https://github.com/lightbringer/dota2ai/raw/mvn-repo/se/lu/lucs/Dota2BotFramework/0.0.1-SNAPSHOT/Dota2BotFramework-0.0.1-20160705.175157-1.war)). It's ending on *.war
 - Rename this file to `Dota2BotFramework.war`. **This is important**, or the auto-configuration will mess up your paths
 - Navigate your web browser to `http://localhost:8080/manager/`. Login using *tomcat* and *tomcat*. 
 - Under "Deploy", select the WAR file you previously downloaded. This will install it as an application.
