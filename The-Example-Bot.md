@@ -1,7 +1,7 @@
 The most frequently asked question is "How do I run the example bot? - I know nothing of web programming". So I decided to refine the example a bit, and split the part that concerns the web service part and the bot. If you are an avid programmer, who knows web technologies, **you do not need this**. However, if you would like to run the example, you need to be familiar with *Java* programming and building an application using *maven*. This document also assumes that you have the Dota2 addon installed and running. Refer to the Readme for that.
 
 The easiest way to get started using the Java code:
-- Load the code of the `Example Bot` project intro eclipse (or your favourite IDE)
+- Load the code of the `Example Bot` project into eclipse (or your favourite IDE that supports maven builds)
 - The pom.xml is preconfigured to compile against the classes of the the Java framework
 - a `mvn package` will build a jar you'll need in the procedure below.
 
